@@ -49,6 +49,8 @@ A total of **205 manual test cases** were documented and executed. Three bugs we
 | Pass Rate | 98.54% | **100%** |
 | Fail Rate | 1.46% | **0%** |
 
+*In the retest, the 3 failed test cases were executed again and the main pages were checked; the other 202 test cases keep their first-run result.*
+
 **Overall Result:** The first run found 3 bugs (202 of 205 passed). The bugs were fixed, and after the retest **all 205 test cases passed, giving a 100% pass rate**.
 
 ---
@@ -126,7 +128,7 @@ The first run found **3 bugs**: the empty phone number message in the booking fo
 
 **Ali Mohamed Abdelsalam**
 
-Junior Software Tester | CS & AI Student – Helwan University
+Junior Software Tester | CS & AI Student – Capital University (formerly Helwan University)
 
 [LinkedIn](https://www.linkedin.com/in/ali-mohamed-abdelsalam/) | [GitHub](https://github.com/Ali-Mohamed-Abdelsalam)
 
